@@ -1,0 +1,21 @@
+{
+  "auth": {
+    "path": "xoisChallangeBot"
+  },
+  "logger": {
+    "level": "info"
+  },
+  "qrCode": {
+    "small": true
+  },
+  "connection": {
+    "reconnectDelayMs": 5000,
+    "maxReconnectAttempts": 5
+  },
+  "retry": {
+    "maxRetries": 3,
+    "initialDelayMs": 2000,
+    "exponentialBackoff": true
+  },
+  "debug": false
+}

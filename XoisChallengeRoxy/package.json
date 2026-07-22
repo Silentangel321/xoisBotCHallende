@@ -1,0 +1,28 @@
+{
+  "name": "XoisChallenge",
+  "version": "1.0.0",
+  "description": "Challenge Bot für XoisChallenge",
+  "main": "bot.js",
+  "type": "module",
+  "scripts": {
+    "start": "node bot.js",
+    "watch": "node --watch bot.js"
+  },
+  "keywords": [
+    "whatsapp",
+    "bot",
+    "baileys",
+    "for-xois-challenge"
+  ],
+  "author": " 🫟 Roxy 🫟",
+  "license": "MIT",
+  "engines": {
+    "node": ">=26.2.0"
+  },
+  "dependencies": {
+    "@hapi/boom": "^10.0.1",
+    "@whiskeysockets/baileys": "^7.0.0-rc13",
+    "pino": "^10.3.1",
+    "qrcode-terminal": "^0.12.0"
+  }
+}
